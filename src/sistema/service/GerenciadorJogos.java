@@ -31,7 +31,7 @@ public class GerenciadorJogos {
                 writer.write(jogo.toCsv());
                 writer.newLine();
             }
-            System.out.println("Tarefas salvas em: " + ARQUIVO_CSV);
+            System.out.println("Jogos salvos em: " + ARQUIVO_CSV);
         }catch(IOException e){
             System.out.println("Erro ao salvar arquivo CSV: " + e.getMessage());
         }
