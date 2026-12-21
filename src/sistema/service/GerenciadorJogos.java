@@ -220,7 +220,7 @@ public class GerenciadorJogos {
                     case 5:
                         jogo.setStatus(Status.Wishlist);
                         System.out.println("Status 'Wishlist' adicionado com sucesso!");
-                        break;
+                        return;
 
                     case 6:
                         jogo.setStatus(Status.Backlog);
