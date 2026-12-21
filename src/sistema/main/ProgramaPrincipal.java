@@ -22,9 +22,10 @@ public class ProgramaPrincipal {
                     |2. Listar todos os jogos\s
                     |3. Wishlist
                     |4. Filtros por Status\s
-                    |5. Editar Status\s
-                    |6. Remover\s
-                    |7. Salvar Arquivo Csv\s
+                    |5. Filtros por Horas\s
+                    |6. Editar Status\s
+                    |7. Remover\s
+                    |8. Salvar Arquivo Csv\s
                     |0. Sair""");
 
             int opcao = scan.nextInt();
