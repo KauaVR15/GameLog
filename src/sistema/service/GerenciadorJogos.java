@@ -215,7 +215,7 @@ public class GerenciadorJogos {
                     case 4:
                         jogo.setStatus(Status.Abandonado);
                         System.out.println("Status 'Abandonado' adicionado com sucesso!");
-                        break;
+                        return;
 
                     case 5:
                         jogo.setStatus(Status.Wishlist);
