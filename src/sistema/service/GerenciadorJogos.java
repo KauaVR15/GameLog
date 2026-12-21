@@ -225,7 +225,7 @@ public class GerenciadorJogos {
                     case 6:
                         jogo.setStatus(Status.Backlog);
                         System.out.println("Status 'Backlog' adicionado com sucesso!");
-                        break;
+                        return;
 
                     case 0:
                         break;
