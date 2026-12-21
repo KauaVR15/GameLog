@@ -104,6 +104,21 @@ public class ProgramaPrincipal {
 
                 case 5:
 
+                    System.out.println("======================Filtros======================");
+                    System.out.println("|Digite ate que hora vc quer filtrar: ");
+
+                    try{
+                        Double valorHoras = scan.nextDouble();
+
+                        gerenciador.filtroHoras(valorHoras);
+                    }catch(InputMismatchException e){
+                        System.out.println("ERRO! Digite um valor válido");
+                        scan.nextLine();
+                }
+                    break;
+
+                case 6:
+
                     System.out.println("======================Status======================");
                     if(!gerenciador.listarJogos()){
                         break;
