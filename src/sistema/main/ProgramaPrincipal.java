@@ -95,11 +95,16 @@ public class ProgramaPrincipal {
                                 |3. Pausado\s
                                 |4. Abandonado\s
                                 |5. Backlog""");
-                    System.out.println("Digite qual vc quer acesar");
-                    int escolhaFiltro = scan.nextInt();
-                    scan.nextLine();
-                    gerenciador.menuFiltro(escolhaFiltro);
+                    System.out.println("Escolha o filtro:");
 
+                    try {
+                        int escolhaFiltro = scan.nextInt();
+                        scan.nextLine();
+                        gerenciador.menuFiltro(escolhaFiltro);
+                    }catch (InputMismatchException e){
+                        System.out.println("ERRO! Digite apenas números válidos para o ID.");
+                        scan.nextLine();
+                    }
                     break;
 
 
