@@ -232,7 +232,7 @@ public class GerenciadorJogos {
 
                     default:
                         System.out.println("Opção de status inválida!");
-                        break;
+                        return;
                 }
             }
         }
