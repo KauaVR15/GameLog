@@ -154,6 +154,19 @@ public class GerenciadorJogos {
         }
     }
 
+    public void filtroHoras(Double horas){ //Exibe todos os jogos que possuem um tempo de campanha em horas inferior ao valor inserido
+        if(listaJogos == null || listaJogos.isEmpty()){
+            System.out.println("A lista está vazia!");
+            return;
+        }
+
+        for (Jogo jogo : listaJogos) {
+            if (jogo.getHorasCampanha() <= horas) {
+                System.out.println(jogo.menu() + " | Horas: " + jogo.getHorasCampanha());
+            }
+        }
+    }
+
     public void escolhaJogo(int id){
         if(listaJogos == null || listaJogos.isEmpty()){
             System.out.println("A lista está vazia!");
