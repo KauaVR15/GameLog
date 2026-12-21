@@ -182,9 +182,13 @@ public class GerenciadorJogos {
         System.out.println("ERRO! ID inválido ou inexistente!");
     }
 
-    public void removerJogo(int id){
-        listaJogos.removeIf(jogo -> jogo.getId() == id);
-        System.out.println("Jogo removido com sucesso!");
+    public void removerJogo(int id) {
+        boolean removido = listaJogos.removeIf(jogo -> jogo.getId() == id);
+        if (removido) {
+            System.out.println("Jogo removido com sucesso!");
+        }else{
+            System.out.println("Nenhum jogo encontrado com ID fornecido!");
+        }
     }
 
     public void colocarStatus(int id, int escolha){
