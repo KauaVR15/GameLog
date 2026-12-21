@@ -234,6 +234,8 @@ public class GerenciadorJogos {
                         System.out.println("Opção de status inválida!");
                         return;
                 }
+            }else{
+                System.out.println("Nenhum jogo encontrado com o ID fornecido!");
             }
         }
     }
