@@ -200,7 +200,7 @@ public class GerenciadorJogos {
                     case 1:
                         jogo.setStatus(Status.Jogando);
                         System.out.println("Status 'Jogando' adicionado com sucesso!");
-                        break;
+                        return;
 
                     case 2:
                         jogo.setStatus(Status.Pausado);
