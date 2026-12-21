@@ -228,7 +228,7 @@ public class GerenciadorJogos {
                         return;
 
                     case 0:
-                        break;
+                        return;
 
                     default:
                         System.out.println("Opção de status inválida!");
